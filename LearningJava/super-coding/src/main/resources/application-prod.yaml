@@ -1,0 +1,10 @@
+# 이 파일은 Spring Boot의 'prod' (production, 운영) 프로필이 활성화되었을 때 적용되는 설정 파일입니다.
+# 파일 이름의 'prod' 부분이 프로필을 지정하며, 여기에 정의된 설정은
+# 기본 설정 파일인 'application.yaml'의 동일한 설정을 덮어씁니다.
+
+# 'server'는 서버 관련 설정을 그룹화하는 키입니다.
+server:
+  # 'port'는 내장 웹 서버가 사용할 포트 번호를 지정합니다.
+  # 'prod' 프로필로 애플리케이션을 실행하면, 기본 포트(application.yaml의 8090) 대신 8100 포트가 사용됩니다.
+  # 실행 예시: java -jar my-app.jar --spring.profiles.active=prod
+  port: 8100
